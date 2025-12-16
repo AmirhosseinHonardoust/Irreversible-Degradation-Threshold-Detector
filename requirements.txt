@@ -1,0 +1,7 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+streamlit
+altair
+joblib
